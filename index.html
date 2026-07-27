@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="pricing-page">
+    <header class="pricing-header">
+      <h1>Choose Your Plan</h1>
+      <p>Simple pricing that scales with you.</p>
+    </header>
+ 
+ 
+    <section class="pricing-grid" aria-label="Pricing plans">
+ 
+      <article class="card" data-plan="basic">
+        <span class="card__badge">BASIC</span>
+        <h2 class="card__title">Basic Plan</h2>
+        <p class="card__price">
+          <span class="card__currency">$</span
+          ><span class="card__amount" data-price-target>--</span
+          ><span class="card__period">/mo</span>
+        </p>
+        <ul class="card__features">
+          <li>5 projects</li>
+          <li>Community support</li>
+          <li>1 GB storage</li>
+        </ul>
+        <button class="card__button" type="button">Choose Basic</button>
+      </article>
+ 
+      <article class="card card--featured" data-plan="pro">
+        <span class="card__badge card__badge--accent">MOST POPULAR</span>
+        <h2 class="card__title">Pro Plan</h2>
+        <p class="card__price">
+          <span class="card__currency">$</span
+          ><span class="card__amount" data-price-target>--</span
+          ><span class="card__period">/mo</span>
+        </p>
+        <ul class="card__features">
+          <li>Unlimited projects</li>
+          <li>Priority support</li>
+          <li>Team collaboration</li>
+          <li>Custom domains</li>
+        </ul>
+        <button class="card__button" type="button">Choose Pro</button>
+      </article>
+ 
+      <article class="card" data-plan="enterprise">
+        <span class="card__badge">ENTERPRISE</span>
+        <h2 class="card__title">Enterprise Plan</h2>
+        <p class="card__price">
+          <span class="card__currency">$</span
+          ><span class="card__amount" data-price-target>--</span
+          ><span class="card__period">/mo</span>
+        </p>
+        <ul class="card__features">
+          <li>Everything in Pro</li>
+          <li>Dedicated account manager</li>
+          <li>Custom integrations</li>
+        </ul>
+        <button class="card__button" type="button">Contact Sales</button>
+      </article>
+
+       <article class="card" data-plan="Org">
+        <span class="card__badge">Organisation</span>
+        <h2 class="card__title">organisation Plan</h2>
+        <p class="card__price">
+          <span class="card__currency">$</span
+          ><span class="card__amount" data-price-target>--</span
+          ><span class="card__period">/mo</span>
+        </p>
+        <ul class="card__features">
+          <li>Benefits off all plan</li>
+          <li>Admin dashboard</li>
+          <li>Enterprise level</li>
+        </ul>
+        <button class="card__button redbutton" type="button">Contact Sales</button>
+      </article>
+ 
+    </section>
+ 
+    <!-- Shown only if the API call fails -->
+    <p class="pricing-fallback" data-fallback hidden>
+      We couldn't load live pricing right now. Showing default prices instead.
+    </p>
+  </main>
+</body>
+</html>
